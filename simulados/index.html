@@ -112,6 +112,7 @@
 <footer>© 2026 MS Aviação Agrícola · Questões elaboradas pela MS Aviação Agrícola para estudo. Não são as questões oficiais da ANAC.</footer>
 
 <script src="questoes.js"></script>
+<script src="questoes-extra.js"></script>
 <script>
 (function () {
   const Q = window.QUESTOES;
@@ -133,6 +134,10 @@
   function salvarRecorde(chave, pct) {
     try { const r = lerRecordes(); if (!(r[chave] >= pct)) { r[chave] = pct; localStorage.setItem("ms-simulados", JSON.stringify(r)); } } catch (e) {}
   }
+
+  function idQ(x) { let h = 0; const s = x.m + "|" + x.q; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return x.m + ":" + (h >>> 0).toString(36); }
+  function lerVistas() { try { return JSON.parse(localStorage.getItem("ms-simulados-vistas") || "{}"); } catch (e) { return {}; } }
+  function salvarVistas(v) { try { localStorage.setItem("ms-simulados-vistas", JSON.stringify(v)); } catch (e) {} }
 
   // Monta os botões de matéria
   function montarInicio() {
@@ -159,7 +164,16 @@
     else pool = Q[chave].lista.map(x => Object.assign({ m: chave }, x));
     let n = parseInt(document.querySelector('input[name="qtd"]:checked').value, 10);
     if (!n || n > pool.length) n = pool.length;
-    const qs = embaralhar(pool).slice(0, n).map(x => {
+    // Sorteia primeiro as questões que a pessoa ainda não viu neste aparelho.
+    // Quando todas já tiverem caído, o histórico da matéria recomeça.
+    const vistas = lerVistas();
+    const novas = pool.filter(x => !vistas[idQ(x)]);
+    const ja = pool.filter(x => vistas[idQ(x)]);
+    const escolhidas = embaralhar(novas).concat(embaralhar(ja)).slice(0, n);
+    if (novas.length < n) pool.forEach(x => delete vistas[idQ(x)]); // banco esgotado: recomeça
+    escolhidas.forEach(x => vistas[idQ(x)] = 1);
+    salvarVistas(vistas);
+    const qs = embaralhar(escolhidas).map(x => {
       const ordem = embaralhar([0, 1, 2, 3]);
       return { q: x.q, e: x.e, m: x.m, alts: ordem.map(i => x.o[i]), certa: ordem.indexOf(0) };
     });
