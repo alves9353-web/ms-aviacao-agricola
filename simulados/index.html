@@ -39,6 +39,9 @@
   .revisao li{margin:12px 0}
   .revisao .resp{font-size:.92rem;color:var(--cinza)}
   .recordes{font-size:.92rem;color:var(--cinza);margin-top:10px}
+  .abas{display:flex;gap:10px;margin:0 0 16px;flex-wrap:wrap}
+  .abas a{flex:1;min-width:180px;text-align:center;padding:14px;border-radius:12px;background:#fff;border:2px solid #e3dfcf;color:var(--verde);font-weight:700;text-decoration:none}
+  .abas a[aria-current]{background:var(--verde);border-color:var(--verde);color:#fff}
   [hidden]{display:none!important}
 </style>
 </head>
@@ -58,6 +61,7 @@
 <main>
   <!-- TELA 1: escolha -->
   <section id="tela-inicio">
+    <div class="abas"><a href="./" aria-current="page">✈️ Piloto Privado</a><a href="comercial.html">🛩️ Piloto Comercial</a></div>
     <div class="card">
       <h2>Escolha o simulado</h2>
       <p>A prova da ANAC é de múltipla escolha, e a aprovação é a partir de <strong>70% de acertos</strong> em cada matéria. Aqui é igual: tire 70% ou mais e você está pronto para a próxima.</p>

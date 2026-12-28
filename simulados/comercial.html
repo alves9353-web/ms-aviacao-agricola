@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulados grátis Piloto Comercial (banca ANAC) | MS Aviação Agrícola</title>
+<meta name="description" content="Simulados gratuitos para a prova teórica de Piloto Comercial da ANAC: Regulamentação, Meteorologia, Navegação Aérea, Teoria de Voo e Conhecimentos Técnicos, com correção e explicação de cada questão.">
+<link rel="canonical" href="https://alves9353-web.github.io/ms-aviacao-agricola/simulados/comercial.html">
+<meta property="og:title" content="Simulados grátis de Piloto Comercial">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../assets/estilo.css">
+<style>
+  .escolha{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .escolha button{font:inherit;text-align:left;background:#fff;border:2px solid #e3dfcf;border-radius:14px;padding:16px 18px;cursor:pointer;transition:border-color .15s,transform .15s}
+  .escolha button:hover{border-color:var(--amarelo);transform:translateY(-2px)}
+  .escolha b{display:block;color:var(--verde);font-size:1.08rem}
+  .escolha small{color:var(--cinza)}
+  .escolha .geral{background:var(--verde);border-color:var(--verde);color:#fff}
+  .escolha .geral b,.escolha .geral small{color:#fff}
+  .qtd{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+  .qtd label{background:var(--claro);border:1px solid #e3dfcf;border-radius:999px;padding:6px 14px;cursor:pointer}
+  .qtd input{margin-right:6px}
+  .barra{height:8px;background:var(--claro);border-radius:99px;overflow:hidden;margin:6px 0 18px}
+  .barra i{display:block;height:100%;background:var(--amarelo);width:0;transition:width .2s}
+  .topoq{display:flex;justify-content:space-between;color:var(--cinza);font-size:.92rem}
+  .pergunta{font-size:1.15rem;font-weight:600;margin:4px 0 14px}
+  .alts{display:grid;gap:10px}
+  .alts button{font:inherit;text-align:left;background:var(--claro);border:2px solid #e3dfcf;border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;gap:10px}
+  .alts button:hover:not(:disabled){border-color:var(--amarelo)}
+  .alts button .l{font-weight:700;color:var(--verde)}
+  .alts button.certa{background:#e3f4df;border-color:#3d8b37}
+  .alts button.errada{background:#fdecea;border-color:#c0392b}
+  .alts button:disabled{cursor:default}
+  .exp{margin-top:14px;display:none}
+  .exp.ver{display:block}
+  .resultado{text-align:center}
+  .nota{font-size:3.2rem;font-weight:800;line-height:1.1}
+  .aprov{color:#2f6b2a}.reprov{color:#c0392b}
+  .revisao li{margin:12px 0}
+  .revisao .resp{font-size:.92rem;color:var(--cinza)}
+  .recordes{font-size:.92rem;color:var(--cinza);margin-top:10px}
+  .abas{display:flex;gap:10px;margin:0 0 16px;flex-wrap:wrap}
+  .abas a{flex:1;min-width:180px;text-align:center;padding:14px;border-radius:12px;background:#fff;border:2px solid #e3dfcf;color:var(--verde);font-weight:700;text-decoration:none}
+  .abas a[aria-current]{background:var(--verde);border-color:var(--verde);color:#fff}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<nav class="topo">
+  <a class="marca" href="../">✈️ MS Aviação Agrícola</a>
+  <a href="../caminho/">Como virar piloto agrícola</a>
+  <a href="../piloto-privado/">Piloto Privado</a>
+  <a href="./" aria-current="page">Simulados</a>
+  <a href="../manuais/">Manuais Ipanema</a>
+</nav>
+<header class="capa com-imagem" style="background-image:url('../assets/capas/piloto-privado.svg')">
+  <span class="selo">GRÁTIS · BANCA ANAC</span>
+  <h1>Simulados de Piloto Comercial</h1>
+  <p>Nível Comercial: IFR, radionavegação, bimotor, turbina, performance e peso e balanceamento. Escolha a matéria, responda e veja na hora a correção e a explicação de cada questão.</p>
+</header>
+<main>
+  <!-- TELA 1: escolha -->
+  <section id="tela-inicio">
+    <div class="abas"><a href="./">✈️ Piloto Privado</a><a href="comercial.html" aria-current="page">🛩️ Piloto Comercial</a></div>
+    <div class="card">
+      <h2>Escolha o simulado</h2>
+      <p>A prova da ANAC é de múltipla escolha, e a aprovação é a partir de <strong>70% de acertos</strong> em cada matéria. Aqui é igual: tire 70% ou mais e você está pronto para a próxima.</p>
+      <p style="margin-top:12px"><strong>Quantas questões?</strong></p>
+      <div class="qtd">
+        <label><input type="radio" name="qtd" value="10">10 questões (rápido)</label>
+        <label><input type="radio" name="qtd" value="20" checked>20 questões (igual à prova)</label>
+        <label><input type="radio" name="qtd" value="0">Todas da matéria</label>
+      </div>
+    </div>
+    <div class="escolha" id="materias"></div>
+    <p class="recordes" id="recordes"></p>
+  </section>
+
+  <!-- TELA 2: questão -->
+  <section class="card" id="tela-questao" hidden>
+    <div class="topoq"><span id="q-materia"></span><span id="q-contador"></span></div>
+    <div class="barra"><i id="q-barra"></i></div>
+    <p class="pergunta" id="q-texto"></p>
+    <div class="alts" id="q-alts"></div>
+    <div class="exp dica" id="q-exp"></div>
+    <div class="botoes">
+      <button class="botao" id="q-prox" hidden>Próxima →</button>
+      <button class="botao sec" id="q-sair">Sair do simulado</button>
+    </div>
+  </section>
+
+  <!-- TELA 3: resultado -->
+  <section id="tela-fim" hidden>
+    <div class="card resultado">
+      <p id="r-materia" style="color:var(--cinza)"></p>
+      <p class="nota" id="r-nota"></p>
+      <p id="r-msg" style="font-size:1.15rem;font-weight:600;margin-top:6px"></p>
+      <p id="r-detalhe" style="color:var(--cinza)"></p>
+      <div class="botoes" style="justify-content:center">
+        <button class="botao" id="r-refazer">Fazer outro igual</button>
+        <button class="botao sec" id="r-inicio">Escolher outra matéria</button>
+      </div>
+    </div>
+    <div class="card" id="r-revisao-card">
+      <h2>Revise o que você errou</h2>
+      <ol class="revisao" id="r-revisao"></ol>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Estude antes de fazer</h2>
+    <p>Cada matéria tem um resumão aqui no site. Errou muito numa delas? Volte no resumo e depois tente de novo.</p>
+    <div class="botoes"><a class="botao" href="../piloto-privado/">Ver o resumão das 5 matérias</a></div>
+  </section>
+</main>
+<footer>© 2026 MS Aviação Agrícola · Questões elaboradas pela MS Aviação Agrícola para estudo. Não são as questões oficiais da ANAC.</footer>
+
+<script src="questoes-pc.js"></script>
+<script>
+(function () {
+  const Q = window.QUESTOES;
+  const $ = id => document.getElementById(id);
+  const LETRAS = ["A", "B", "C", "D"];
+  const telas = ["tela-inicio", "tela-questao", "tela-fim"];
+  let estado = null;
+
+  function mostrar(id) {
+    telas.forEach(t => $(t).hidden = t !== id);
+    window.scrollTo({ top: document.querySelector("main").offsetTop - 60, behavior: "smooth" });
+  }
+  function embaralhar(a) {
+    a = a.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  function lerRecordes() { try { return JSON.parse(localStorage.getItem("ms-simulados-pc") || "{}"); } catch (e) { return {}; } }
+  function salvarRecorde(chave, pct) {
+    try { const r = lerRecordes(); if (!(r[chave] >= pct)) { r[chave] = pct; localStorage.setItem("ms-simulados-pc", JSON.stringify(r)); } } catch (e) {}
+  }
+
+  function idQ(x) { let h = 0; const s = x.m + "|" + x.q; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return x.m + ":" + (h >>> 0).toString(36); }
+  function lerVistas() { try { return JSON.parse(localStorage.getItem("ms-simulados-pc-vistas") || "{}"); } catch (e) { return {}; } }
+  function salvarVistas(v) { try { localStorage.setItem("ms-simulados-pc-vistas", JSON.stringify(v)); } catch (e) {} }
+
+  // Monta os botões de matéria
+  function montarInicio() {
+    const box = $("materias");
+    box.innerHTML = "";
+    const rec = lerRecordes();
+    const total = Object.values(Q).reduce((s, m) => s + m.lista.length, 0);
+    const geral = document.createElement("button");
+    geral.className = "geral";
+    geral.innerHTML = "<b>🎯 Prova geral</b><small>Questões das 5 matérias misturadas · " + total + " no banco" + (rec.geral != null ? " · seu melhor: " + rec.geral + "%" : "") + "</small>";
+    geral.onclick = () => iniciar("geral");
+    box.appendChild(geral);
+    Object.keys(Q).forEach(k => {
+      const b = document.createElement("button");
+      b.innerHTML = "<b>" + Q[k].nome + "</b><small>" + Q[k].lista.length + " questões" + (rec[k] != null ? " · seu melhor: " + rec[k] + "%" : "") + "</small>";
+      b.onclick = () => iniciar(k);
+      box.appendChild(b);
+    });
+  }
+
+  function iniciar(chave) {
+    let pool;
+    if (chave === "geral") pool = Object.keys(Q).flatMap(k => Q[k].lista.map(x => Object.assign({ m: k }, x)));
+    else pool = Q[chave].lista.map(x => Object.assign({ m: chave }, x));
+    let n = parseInt(document.querySelector('input[name="qtd"]:checked').value, 10);
+    if (!n || n > pool.length) n = pool.length;
+    // Sorteia primeiro as questões que a pessoa ainda não viu neste aparelho.
+    // Quando todas já tiverem caído, o histórico da matéria recomeça.
+    const vistas = lerVistas();
+    const novas = pool.filter(x => !vistas[idQ(x)]);
+    const ja = pool.filter(x => vistas[idQ(x)]);
+    const escolhidas = embaralhar(novas).concat(embaralhar(ja)).slice(0, n);
+    if (novas.length < n) pool.forEach(x => delete vistas[idQ(x)]); // banco esgotado: recomeça
+    escolhidas.forEach(x => vistas[idQ(x)] = 1);
+    salvarVistas(vistas);
+    const qs = embaralhar(escolhidas).map(x => {
+      const ordem = embaralhar([0, 1, 2, 3]);
+      return { q: x.q, e: x.e, m: x.m, alts: ordem.map(i => x.o[i]), certa: ordem.indexOf(0) };
+    });
+    estado = { chave, qs, i: 0, acertos: 0, erros: [] };
+    mostrar("tela-questao");
+    mostrarQuestao();
+  }
+
+  function mostrarQuestao() {
+    const { qs, i, chave } = estado;
+    const item = qs[i];
+    $("q-materia").textContent = chave === "geral" ? "Prova geral · " + Q[item.m].nome : Q[chave].nome;
+    $("q-contador").textContent = "Questão " + (i + 1) + " de " + qs.length;
+    $("q-barra").style.width = (i / qs.length * 100) + "%";
+    $("q-texto").textContent = item.q;
+    $("q-exp").className = "exp dica";
+    $("q-prox").hidden = true;
+    const box = $("q-alts");
+    box.innerHTML = "";
+    item.alts.forEach((t, j) => {
+      const b = document.createElement("button");
+      b.innerHTML = '<span class="l">' + LETRAS[j] + ')</span><span></span>';
+      b.lastChild.textContent = t;
+      b.onclick = () => responder(j);
+      box.appendChild(b);
+    });
+  }
+
+  function responder(j) {
+    const item = estado.qs[estado.i];
+    const botoes = $("q-alts").children;
+    Array.from(botoes).forEach(b => b.disabled = true);
+    botoes[item.certa].classList.add("certa");
+    const acertou = j === item.certa;
+    if (acertou) estado.acertos++;
+    else { botoes[j].classList.add("errada"); estado.erros.push({ item, marcada: j }); }
+    const exp = $("q-exp");
+    exp.innerHTML = "<strong>" + (acertou ? "✅ Certa!" : "❌ Errada. A resposta é a " + LETRAS[item.certa] + ".") + "</strong> ";
+    exp.appendChild(document.createTextNode(item.e));
+    exp.classList.add("ver");
+    const prox = $("q-prox");
+    prox.textContent = estado.i + 1 < estado.qs.length ? "Próxima →" : "Ver resultado";
+    prox.hidden = false;
+    prox.focus();
+  }
+
+  function proxima() {
+    estado.i++;
+    if (estado.i < estado.qs.length) mostrarQuestao();
+    else terminar();
+  }
+
+  function terminar() {
+    const { qs, acertos, chave, erros } = estado;
+    const pct = Math.round(acertos / qs.length * 100);
+    salvarRecorde(chave, pct);
+    $("r-materia").textContent = chave === "geral" ? "Prova geral" : Q[chave].nome;
+    const nota = $("r-nota");
+    nota.textContent = pct + "%";
+    nota.className = "nota " + (pct >= 70 ? "aprov" : "reprov");
+    $("r-msg").textContent = pct >= 70 ? "Aprovado! Mandou bem. ✈️" : "Ainda não. Revise e tente de novo.";
+    $("r-detalhe").textContent = acertos + " acertos em " + qs.length + " questões · aprovação a partir de 70%";
+    const lista = $("r-revisao");
+    lista.innerHTML = "";
+    erros.forEach(({ item, marcada }) => {
+      const li = document.createElement("li");
+      const p = document.createElement("strong"); p.textContent = item.q; li.appendChild(p);
+      const r = document.createElement("div"); r.className = "resp";
+      r.textContent = "Você marcou: " + item.alts[marcada] + " · Certa: " + item.alts[item.certa];
+      li.appendChild(r);
+      const ex = document.createElement("div"); ex.textContent = item.e + " "; li.appendChild(ex);
+      const a = document.createElement("a"); a.href = Q[item.m].pagina; a.textContent = "Revisar " + Q[item.m].nome + " →"; ex.appendChild(a);
+      lista.appendChild(li);
+    });
+    $("r-revisao-card").hidden = erros.length === 0;
+    montarInicio();
+    mostrar("tela-fim");
+  }
+
+  $("q-prox").onclick = proxima;
+  $("q-sair").onclick = () => { montarInicio(); mostrar("tela-inicio"); };
+  $("r-refazer").onclick = () => iniciar(estado.chave);
+  $("r-inicio").onclick = () => mostrar("tela-inicio");
+
+  // Link direto: simulados/#meteorologia abre a matéria
+  montarInicio();
+  const hash = location.hash.replace("#", "");
+  if (Q[hash] || hash === "geral") iniciar(hash);
+})();
+</script>
+</body>
+</html>
