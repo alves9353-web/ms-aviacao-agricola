@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navegação Aérea (PP): resumão para a banca ANAC | MS Aviação Agrícola</title>
+<meta name="description" content="Resumo de Navegação Aérea VFR para Piloto Privado: coordenadas, unidades, cartas e projeções, rumos e proas, declinação magnética, velocidades, vento e deriva, cálculos e fusos horários.">
+<link rel="canonical" href="https://alves9353-web.github.io/ms-aviacao-agricola/piloto-privado/navegacao.html">
+<link rel="stylesheet" href="../assets/estilo.css">
+</head>
+<body>
+<nav class="topo">
+  <a class="marca" href="../">✈️ MS Aviação Agrícola</a>
+  <a href="./">Piloto Privado</a>
+  <a href="regulamentos.html">Regulamentos</a>
+  <a href="meteorologia.html">Meteorologia</a>
+  <a href="navegacao.html" aria-current="page">Navegação</a>
+  <a href="teoria-de-voo.html">Teoria de Voo</a>
+  <a href="conhecimentos-tecnicos.html">Conh. Técnicos</a>
+</nav>
+<header class="capa com-imagem" style="background-image:url('../assets/capas/navegacao.svg')">
+  <span class="selo">PILOTO PRIVADO · MATÉRIA 3 DE 5</span>
+  <h1>Navegação Aérea</h1>
+  <p>Saber onde você está, para onde vai, quanto tempo leva e quanto combustível precisa.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Nesta página</h2>
+    <div class="indice">
+      <a href="#tipos">Tipos de navegação</a><a href="#terra">Terra e coordenadas</a><a href="#unidades">Unidades</a>
+      <a href="#cartas">Cartas e projeções</a><a href="#direcoes">Rumo, proa e declinação</a><a href="#velocidades">Velocidades</a>
+      <a href="#vento">Vento e deriva</a><a href="#calculos">Cálculos de voo</a><a href="#fusos">Fusos horários</a><a href="#banca">O que mais cai</a>
+    </div>
+  </section>
+
+  <section class="card" id="tipos">
+    <h2>Tipos de navegação</h2>
+    <ul>
+      <li><strong>Visual (por contato):</strong> seguindo referências no terreno: rios, estradas, ferrovias, cidades, represas.</li>
+      <li><strong>Estimada:</strong> calcula a posição a partir do último ponto conhecido, com proa, velocidade, tempo e vento. O vento é o fator que mais atrapalha.</li>
+      <li><strong>Radionavegação:</strong> com auxílios de rádio (VOR, NDB/ADF, DME).</li>
+      <li><strong>Por satélite:</strong> GPS (GNSS).</li>
+    </ul>
+    <div class="dica">No PP você treina a <strong>visual + estimada</strong>: rota traçada na carta, pontos de checagem e tempo estimado entre eles. O GPS ajuda, mas a banca e o cheque cobram que você saiba navegar sem ele.</div>
+  </section>
+
+  <section class="card" id="terra">
+    <h2>A Terra e as coordenadas</h2>
+    <ul>
+      <li>A Terra é levemente achatada nos polos, mas para navegar é considerada uma esfera. Ela gira de <strong>oeste para leste</strong>.</li>
+      <li><strong>Círculo máximo:</strong> divide a Terra em duas metades iguais (o Equador e todos os meridianos com seus antimeridianos). O <strong>menor caminho</strong> entre dois pontos é um arco de círculo máximo.</li>
+      <li><strong>Paralelos:</strong> círculos paralelos ao Equador (círculos menores). Marcam a <strong>latitude</strong>, de 0° a 90° N ou S.</li>
+      <li><strong>Meridianos:</strong> semicírculos de polo a polo. Marcam a <strong>longitude</strong>, de 0° a 180° E ou W, a partir de <strong>Greenwich</strong>. O antimeridiano de Greenwich (180°) é a Linha Internacional de Data.</li>
+      <li><strong>Ortodrômica:</strong> rota do círculo máximo, corta os meridianos em ângulos diferentes (mais curta). <strong>Loxodrômica:</strong> rumo constante, corta todos os meridianos no mesmo ângulo.</li>
+    </ul>
+    <h3>Diferença de latitude e longitude</h3>
+    <ul>
+      <li><strong>Mesmo hemisfério:</strong> subtrai. <strong>Hemisférios diferentes:</strong> soma.</li>
+      <li>Se a DLO passar de 180°, subtraia de 360°.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="unidades">
+    <h2>Unidades que você precisa saber</h2>
+    <div class="tabela"><table>
+      <tr><th>Unidade</th><th>Equivale a</th></tr>
+      <tr><td>1 milha náutica (NM)</td><td>1.852 m = <strong>1 minuto de arco</strong> de latitude</td></tr>
+      <tr><td>1° de latitude</td><td>60 NM</td></tr>
+      <tr><td>1 milha terrestre (SM)</td><td>1.609 m</td></tr>
+      <tr><td>1 pé (ft)</td><td>0,3048 m (1.000 ft ≈ 305 m)</td></tr>
+      <tr><td>1 nó (kt)</td><td>1 NM por hora (≈ 1,852 km/h)</td></tr>
+    </table></div>
+  </section>
+
+  <section class="card" id="cartas">
+    <h2>Cartas e projeções</h2>
+    <ul>
+      <li><strong>Lambert</strong> (cônica): escala praticamente constante, linha reta ≈ <strong>ortodrômica</strong>, rumo lido no meridiano médio. É a projeção da <strong>WAC</strong>, a carta mais usada na navegação visual.</li>
+      <li><strong>Mercator</strong> (cilíndrica): paralelos e meridianos retos e a 90°, linha reta = <strong>loxodrômica</strong>; distorce muito em altas latitudes.</li>
+      <li><strong>Escala:</strong> 1:1.000.000 significa que 1 cm na carta = 10 km no terreno. Pode ser numérica ou gráfica.</li>
+    </ul>
+    <h3>Publicações e cartas do dia a dia (AISWEB)</h3>
+    <ul>
+      <li><strong>WAC:</strong> carta aeronáutica mundial, 1:1.000.000, para navegação visual.</li>
+      <li><strong>ENRC (ERC):</strong> carta de rota, para voo IFR e aerovias.</li>
+      <li><strong>VAC:</strong> carta de aproximação visual de um aeródromo.</li>
+      <li><strong>ROTAER:</strong> manual com as informações de cada aeródromo (pista, frequências, horários).</li>
+      <li><strong>AIP</strong> e <strong>NOTAM</strong>: informações oficiais e avisos temporários. Sempre leia os NOTAM antes de voar.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="direcoes">
+    <h2>Rumo, proa e declinação magnética</h2>
+    <ul>
+      <li><strong>Rumo (R):</strong> a direção da linha que você quer seguir. <strong>Proa (P):</strong> para onde o nariz do avião aponta. <strong>Rota:</strong> o caminho que o avião realmente fez.</li>
+      <li><strong>Norte verdadeiro (NV):</strong> o polo geográfico. <strong>Norte magnético (NM):</strong> para onde a bússola aponta.</li>
+      <li><strong>Declinação magnética (DMG):</strong> ângulo entre o NV e o NM. Pode ser <strong>E</strong> ou <strong>W</strong>. Linhas de mesma declinação: <strong>isogônicas</strong>. Declinação zero: <strong>agônica</strong>.</li>
+      <li><strong>Desvio da bússola:</strong> erro causado pelas peças metálicas e pelos equipamentos elétricos do próprio avião. Fica no cartão de desvios.</li>
+    </ul>
+    <div class="dica"><strong>Conversão:</strong> do verdadeiro para o magnético, <strong>W soma, E subtrai</strong>. RM = RV + DMG W · RM = RV − DMG E. No Brasil, a declinação é oeste, então o rumo magnético fica maior que o verdadeiro.<br><br>Exemplo: RV 090°, DMG 15° W → RM = 105°.</div>
+  </section>
+
+  <section class="card" id="velocidades">
+    <h2>Velocidades</h2>
+    <div class="tabela"><table>
+      <tr><th>Sigla</th><th>Nome</th><th>O que é</th></tr>
+      <tr><td>VI</td><td>Indicada</td><td>O que o velocímetro mostra, sem correção.</td></tr>
+      <tr><td>VC</td><td>Calibrada</td><td>VI corrigida dos erros de instalação e do instrumento.</td></tr>
+      <tr><td>VA</td><td>Aerodinâmica (verdadeira)</td><td>VC corrigida para altitude e temperatura. É a velocidade em relação à massa de ar. Cresce cerca de <strong>2% a cada 1.000 ft</strong> em relação à indicada.</td></tr>
+      <tr><td>VS</td><td>No solo</td><td>Velocidade em relação ao chão: VA mais ou menos o vento.</td></tr>
+    </table></div>
+    <ul>
+      <li>Vento de <strong>cauda</strong>: VS &gt; VA. Vento de <strong>proa</strong>: VS &lt; VA.</li>
+      <li>O velocímetro usa pressão <strong>dinâmica</strong> (tubo de Pitot) e <strong>estática</strong>.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="vento">
+    <h2>Vento, deriva e o triângulo de velocidades</h2>
+    <ul>
+      <li><strong>Deriva (DR):</strong> ângulo entre a proa e a rota, causado pelo vento lateral. Vento da esquerda empurra para a direita (deriva direita, +), e vice-versa.</li>
+      <li><strong>Correção de deriva (CD):</strong> aproar o avião um pouco <strong>para o lado de onde vem o vento</strong>, para manter a rota.</li>
+      <li><strong>Triângulo de velocidades:</strong> VA + proa, vento (direção e velocidade) e VS + rota. Sabendo dois lados, acha o terceiro com o computador de voo (E6B ou CR) ou no aplicativo.</li>
+    </ul>
+    <div class="dica"><strong>Regra dos 60:</strong> 1° de erro a 60 NM de distância desloca você 1 NM para o lado. Útil para corrigir a proa quando percebe que saiu da rota.</div>
+  </section>
+
+  <section class="card" id="calculos">
+    <h2>Cálculos de voo</h2>
+    <ul>
+      <li><strong>Tempo</strong> = distância ÷ VS. Ex.: 90 NM a 120 kt = 0,75 h = <strong>45 min</strong>.</li>
+      <li><strong>Distância</strong> = VS × tempo. <strong>Velocidade</strong> = distância ÷ tempo.</li>
+      <li><strong>Combustível</strong> = tempo × consumo horário. Ex.: 1h30 a 40 L/h = 60 L, mais a reserva da regra (veja <a href="regulamentos.html#plano">Regulamentos</a>).</li>
+      <li><strong>Hora estimada (ETA)</strong> = hora de decolagem + tempo de voo.</li>
+    </ul>
+    <h3>Planejando uma navegação VFR</h3>
+    <ol>
+      <li>Trace a rota na carta e meça o rumo verdadeiro e a distância.</li>
+      <li>Converta para rumo magnético e escolha o nível de cruzeiro.</li>
+      <li>Escolha pontos de checagem fáceis de ver a cada 15–20 min.</li>
+      <li>Leia METAR, TAF, NOTAM e ROTAER do destino e da alternativa.</li>
+      <li>Calcule proa, VS, tempos e combustível com o vento previsto.</li>
+      <li>Em voo, compare a hora real com a estimada em cada ponto e corrija.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="fusos">
+    <h2>Fusos horários</h2>
+    <ul>
+      <li>360° ÷ 24 h = <strong>15° de longitude = 1 hora</strong>. Logo, 1° = 4 min.</li>
+      <li>A aviação usa a hora <strong>UTC</strong> (hora "Zulu", Z), a mesma no mundo todo.</li>
+      <li><strong>A oeste de Greenwich</strong> (o Brasil inteiro): a hora local é <strong>menor</strong> que a UTC. Para achar a UTC, <strong>some</strong> o fuso.</li>
+      <li>Brasília: UTC −3. <strong>Mato Grosso do Sul: UTC −4.</strong> Ex.: 08:00 em Campo Grande = 12:00Z.</li>
+    </ul>
+  </section>
+
+  <section class="card banca" id="banca">
+    <h2>O que mais cai na banca</h2>
+    <ul>
+      <li>1 NM = 1.852 m = 1 minuto de latitude.</li>
+      <li>Ortodrômica × loxodrômica; Lambert × Mercator.</li>
+      <li>Converter RV ↔ RM com a declinação (W soma).</li>
+      <li>Diferença entre rumo, proa e rota; o que é deriva.</li>
+      <li>VI, VC, VA e VS na ordem, e o efeito do vento na VS.</li>
+      <li>Contas de tempo, distância, velocidade e combustível.</li>
+      <li>Fusos: 15° = 1 h; converter hora local ↔ UTC.</li>
+    </ul>
+  </section>
+
+  <nav class="navmat">
+    <a href="meteorologia.html"><small>← Anterior</small>Meteorologia</a>
+    <a class="prox" href="teoria-de-voo.html"><small>Próxima →</small>Teoria de Voo</a>
+  </nav>
+</main>
+<footer>© 2026 MS Aviação Agrícola · Material de estudo resumido. Não substitui a escola homologada nem as normas oficiais (ANAC/DECEA).</footer>
+</body>
+</html>
