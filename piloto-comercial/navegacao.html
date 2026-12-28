@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navegação Aérea (PC): resumão para a banca ANAC | MS Aviação Agrícola</title>
+<meta name="description" content="Resumo de Navegação Aérea para Piloto Comercial: VOR, NDB e ADF, DME, ILS, GPS, RNAV e RNP, cartas IFR (ENRC, SID, STAR, IAC), cálculos de descida e regra dos 60.">
+<link rel="canonical" href="https://alves9353-web.github.io/ms-aviacao-agricola/piloto-comercial/navegacao.html">
+<link rel="stylesheet" href="../assets/estilo.css">
+</head>
+<body>
+<nav class="topo">
+  <a class="marca" href="../">✈️ MS Aviação Agrícola</a>
+  <a href="./">Piloto Comercial</a>
+  <a href="regulamentacao.html">Regulamentação</a>
+  <a href="meteorologia.html">Meteorologia</a>
+  <a href="navegacao.html" aria-current="page">Navegação</a>
+  <a href="teoria-de-voo.html">Teoria de Voo</a>
+  <a href="conhecimentos-tecnicos.html">Conh. Técnicos</a>
+  <a href="../simulados/comercial.html">Simulados</a>
+</nav>
+<header class="capa com-imagem" style="background-image:url('../assets/capas/navegacao.svg')">
+  <span class="selo">PILOTO COMERCIAL · MATÉRIA 3 DE 5</span>
+  <h1>Navegação Aérea</h1>
+  <p>Da navegação visual para a radionavegação: VOR, ADF, DME, ILS e GPS.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Nesta página</h2>
+    <div class="indice">
+      <a href="#vor">VOR</a><a href="#adf">NDB e ADF</a><a href="#dme">DME</a><a href="#ils">ILS</a>
+      <a href="#gps">GPS, RNAV e RNP</a><a href="#cartas">Cartas IFR</a><a href="#calculos">Cálculos</a><a href="#banca">O que mais cai</a>
+    </div>
+    <div class="dica"><strong>Base:</strong> a <a href="../piloto-privado/navegacao.html">Navegação do PP</a> (coordenadas, declinação, triângulo de velocidades, fusos) continua valendo.</div>
+  </section>
+
+  <section class="card" id="vor">
+    <h2>VOR</h2>
+    <ul>
+      <li>Frequência: <strong>108,00 a 117,95 MHz</strong> (VHF). Alcance em linha de visada.</li>
+      <li><strong>Radial</strong> = marcação <strong>magnética</strong> que <strong>sai</strong> da estação. Radial 270 = você está a oeste da estação.</li>
+      <li>Para ir até a estação pelo radial 090, selecione o curso <strong>270</strong> com indicação <strong>TO</strong>.</li>
+      <li>A bandeira <strong>TO/FROM</strong> depende da sua <strong>posição</strong>, não da proa.</li>
+      <li><strong>CDI:</strong> deflexão total ≈ <strong>10°</strong> (cerca de 2° por ponto).</li>
+    </ul>
+  </section>
+
+  <section class="card" id="adf">
+    <h2>NDB e ADF</h2>
+    <ul>
+      <li>NDB opera em <strong>LF/MF</strong>; o receptor a bordo é o <strong>ADF</strong>.</li>
+      <li>O ponteiro do ADF mostra a <strong>marcação relativa (MR)</strong>: o ângulo entre o nariz e a estação.</li>
+      <li><strong>Rumo magnético para a estação = proa magnética + MR</strong> (se passar de 360, subtraia 360).</li>
+      <li>Exemplo: PM 060° + MR 030° = RM <strong>090°</strong> para a estação.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="dme">
+    <h2>DME</h2>
+    <ul>
+      <li>Mede a <strong>distância inclinada</strong> (oblíqua), não a horizontal.</li>
+      <li>Sobre a estação, o DME mostra a sua altura: a 6.000 ft, cerca de <strong>1 NM</strong>.</li>
+      <li>O erro é grande perto da estação e alto; pequeno longe dela.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="ils">
+    <h2>ILS</h2>
+    <div class="tabela"><table>
+      <tr><th>Parte</th><th>O que dá</th><th>Detalhe</th></tr>
+      <tr><td>Localizer</td><td>Guia <strong>lateral</strong> (eixo da pista)</td><td>VHF 108,10–111,95 MHz; bem mais sensível que o VOR.</td></tr>
+      <tr><td>Glide slope</td><td>Guia <strong>vertical</strong> (rampa)</td><td>UHF 329–335 MHz; rampa típica de <strong>3°</strong>.</td></tr>
+      <tr><td>Marcadores</td><td>Posição na final</td><td>OM <strong>azul</strong>, MM <strong>âmbar</strong>, IM <strong>branco</strong>.</td></tr>
+    </table></div>
+  </section>
+
+  <section class="card" id="gps">
+    <h2>GPS, RNAV e RNP</h2>
+    <ul>
+      <li><strong>3 satélites:</strong> posição 2D. <strong>4 satélites:</strong> posição 3D. <strong>RAIM</strong> (checagem de integridade): pelo menos 5.</li>
+      <li><strong>RNAV:</strong> navegação de área entre pontos quaisquer (waypoints), sem precisar sobrevoar estações.</li>
+      <li><strong>RNP:</strong> RNAV com <strong>monitoramento e alerta de desempenho</strong> a bordo.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="cartas">
+    <h2>Cartas IFR</h2>
+    <div class="tabela"><table>
+      <tr><th>Carta</th><th>Para quê</th></tr>
+      <tr><td>ENRC L / ENRC H</td><td>Rotas no espaço inferior / superior</td></tr>
+      <tr><td>SID</td><td>Saída padrão por instrumentos</td></tr>
+      <tr><td>STAR</td><td>Chegada padrão por instrumentos</td></tr>
+      <tr><td>IAC</td><td>Aproximação por instrumentos</td></tr>
+      <tr><td>ADC</td><td>Carta de aeródromo (pátio, pistas, táxi)</td></tr>
+    </table></div>
+  </section>
+
+  <section class="card" id="calculos">
+    <h2>Cálculos que caem</h2>
+    <ul>
+      <li><strong>Rampa de 3°</strong> ≈ <strong>300 ft por NM</strong>.</li>
+      <li><strong>Razão de descida</strong> na rampa ≈ <strong>velocidade no solo × 5</strong> (ft/min). GS 120 kt → cerca de 600 ft/min.</li>
+      <li><strong>Início da descida:</strong> altitude a perder ÷ 300. Para perder 9.000 ft → 30 NM antes.</li>
+      <li><strong>Regra dos 60:</strong> erro (graus) = desvio (NM) × 60 ÷ distância voada (NM).</li>
+      <li><strong>Combustível do trecho:</strong> tempo (distância ÷ velocidade no solo) × consumo por hora.</li>
+    </ul>
+  </section>
+
+  <section class="card banca" id="banca">
+    <h2>O que mais cai na banca</h2>
+    <ul>
+      <li>Radial, TO/FROM e qual curso selecionar.</li>
+      <li>Conta do ADF: RM = PM + MR.</li>
+      <li>DME mede distância oblíqua.</li>
+      <li>Partes do ILS e as cores dos marcadores.</li>
+      <li>Quantos satélites o GPS precisa, e o que é RAIM.</li>
+      <li>Nomes das cartas (SID, STAR, IAC, ENRC).</li>
+      <li>Contas de descida (300 ft/NM e GS × 5).</li>
+    </ul>
+  </section>
+
+  <section class="card" style="text-align:center"><h2>Teste o que aprendeu</h2><p>Responda questões desta matéria com correção na hora.</p><div class="botoes" style="justify-content:center"><a class="botao" href="../simulados/comercial.html#navegacao">Fazer o simulado</a></div></section>
+
+  <nav class="navmat">
+    <a href="meteorologia.html"><small>← Anterior</small>Meteorologia</a>
+    <a class="prox" href="teoria-de-voo.html"><small>Próxima →</small>Teoria de Voo</a>
+  </nav>
+</main>
+<footer>© 2026 MS Aviação Agrícola · Material de estudo resumido. Não substitui a escola homologada nem as normas oficiais (ANAC/DECEA).</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 // Banco de questões — Piloto Comercial (avião). A alternativa CERTA é sempre a primeira; a tela embaralha.
 window.QUESTOES = {
-  regulamentos: { nome: "Regulamentação", pagina: "../piloto-privado/regulamentos.html", lista: [
+  regulamentos: { nome: "Regulamentação", pagina: "../piloto-comercial/regulamentacao.html", lista: [
     { q: "A lei que é o Código Brasileiro de Aeronáutica (CBA) é a:", o: ["Lei 7.565/1986", "Lei 13.475/2017", "Lei 8.666/1993", "Lei 11.182/2005"], e: "CBA: Lei 7.565/1986. Lei do Aeronauta: 13.475/2017. Lei de criação da ANAC: 11.182/2005." },
     { q: "A lei que regulamenta a profissão de aeronauta é a:", o: ["Lei 13.475/2017", "Lei 7.565/1986", "Lei 7.183/1984, ainda em vigor integralmente", "RBAC 61"], e: "A Lei 13.475/2017 substituiu a antiga Lei 7.183/1984." },
     { q: "Pelo RBAC 61, para obter a licença de Piloto Comercial de avião, o candidato precisa de, no mínimo:", o: ["200 h de voo, ou 150 h se feitas num curso homologado", "100 h de voo", "40 h de voo", "500 h de voo"], e: "200 h no total, reduzidas para 150 h quando todo o treinamento é feito num curso homologado." },
@@ -31,7 +31,7 @@ window.QUESTOES = {
     { q: "O código transponder 7700 deve ser usado para:", o: ["Emergência", "Falha de comunicação", "Interferência ilícita", "Voo VFR sem plano"], e: "7700 emergência, 7600 falha de comunicação, 7500 interferência ilícita." }
   ]},
 
-  meteorologia: { nome: "Meteorologia", pagina: "../piloto-privado/meteorologia.html", lista: [
+  meteorologia: { nome: "Meteorologia", pagina: "../piloto-comercial/meteorologia.html", lista: [
     { q: "A corrente de jato (jet stream) é encontrada normalmente:", o: ["Perto da tropopausa, com ventos acima de 50 kt", "Perto do solo, à noite", "Só sobre o oceano", "Dentro dos Cumulonimbus"], e: "Faixa estreita de vento forte perto da tropopausa; associada a turbulência de céu claro." },
     { q: "A turbulência de céu claro (CAT) está associada principalmente:", o: ["A cortantes de vento perto da corrente de jato", "A nuvens Cumulus de bom tempo", "Ao nevoeiro", "À brisa marítima"], e: "CAT: turbulência sem nuvens, ligada ao windshear em altitude, perto do jato." },
     { q: "A Zona de Convergência Intertropical (ZCIT) é uma faixa de:", o: ["Baixa pressão perto do Equador, com muita nebulosidade convectiva", "Alta pressão nos polos", "Ar seco e estável", "Ventos de oeste fortes"], e: "Os alísios se encontram e o ar sobe: trovoadas e pancadas frequentes." },
@@ -60,7 +60,7 @@ window.QUESTOES = {
     { q: "O vento de 210° com 20 kt, numa pista 18, tem componente de través de aproximadamente:", o: ["10 kt", "20 kt", "17 kt", "5 kt"], e: "Ângulo de 30°: sen 30° = 0,5. 20 × 0,5 = 10 kt." }
   ]},
 
-  navegacao: { nome: "Navegação Aérea", pagina: "../piloto-privado/navegacao.html", lista: [
+  navegacao: { nome: "Navegação Aérea", pagina: "../piloto-comercial/navegacao.html", lista: [
     { q: "A faixa de frequências do VOR é de:", o: ["108,00 a 117,95 MHz", "190 a 1.750 kHz", "329 a 335 MHz", "118 a 137 MHz"], e: "VOR em VHF: 108–117,95 MHz. Comunicação: 118–137 MHz." },
     { q: "O NDB opera nas faixas de:", o: ["LF e MF", "VHF", "UHF", "SHF"], e: "NDB: baixa e média frequência; recebido pelo ADF." },
     { q: "Um radial de VOR é:", o: ["Uma marcação magnética saindo da estação", "Uma marcação verdadeira chegando à estação", "Uma distância", "Uma frequência"], e: "Radial 090 = linha que sai da estação para o leste magnético." },
@@ -91,7 +91,7 @@ window.QUESTOES = {
     { q: "Num voo de 300 NM com velocidade no solo de 150 kt e consumo de 60 L/h, o combustível do trecho é:", o: ["120 L", "90 L", "150 L", "60 L"], e: "300 ÷ 150 = 2 h. 2 × 60 = 120 L." }
   ]},
 
-  teoria: { nome: "Teoria de Voo", pagina: "../piloto-privado/teoria-de-voo.html", lista: [
+  teoria: { nome: "Teoria de Voo", pagina: "../piloto-comercial/teoria-de-voo.html", lista: [
     { q: "O número Mach é a relação entre:", o: ["A velocidade verdadeira e a velocidade do som no local", "A velocidade indicada e a verdadeira", "A velocidade no solo e a do vento", "A velocidade e a altitude"], e: "M = VA ÷ velocidade do som, que depende da temperatura." },
     { q: "A velocidade do som diminui quando:", o: ["A temperatura diminui", "A temperatura aumenta", "A pressão aumenta", "A umidade diminui"], e: "Depende só da temperatura: ar mais frio, som mais lento." },
     { q: "O Mach crítico é o número Mach em que:", o: ["O escoamento atinge a velocidade do som em algum ponto da asa", "O avião ultrapassa Mach 1", "O motor para", "O avião estola em baixa velocidade"], e: "Acima do Mach crítico surgem ondas de choque locais." },
@@ -123,7 +123,7 @@ window.QUESTOES = {
     { q: "Para evitar a esteira de um avião grande que decolou, o avião menor deve:", o: ["Sair do chão antes do ponto de rotação do grande e subir acima da trajetória dele", "Decolar depois do ponto de rotação dele", "Subir abaixo da trajetória dele", "Decolar imediatamente atrás"], e: "Os vórtices começam na rotação; fique acima e à frente desse ponto." }
   ]},
 
-  tecnicos: { nome: "Conhecimentos Técnicos", pagina: "../piloto-privado/conhecimentos-tecnicos.html", lista: [
+  tecnicos: { nome: "Conhecimentos Técnicos", pagina: "../piloto-comercial/conhecimentos-tecnicos.html", lista: [
     { q: "O turbocompressor é acionado:", o: ["Pelos gases de escape", "Diretamente pelo eixo de manivelas", "Por um motor elétrico", "Pelo sistema hidráulico"], e: "Turbo: gases de escape. Compressor mecânico (supercharger): eixo do motor." },
     { q: "A wastegate, no sistema de turbo, serve para:", o: ["Controlar quanto gás de escape passa pela turbina", "Aquecer o carburador", "Medir o combustível", "Resfriar o óleo"], e: "Fechando a wastegate, mais gás vai para a turbina e a pressão de admissão sobe." },
     { q: "A principal vantagem do motor turboalimentado é:", o: ["Manter a potência até altitudes maiores", "Dispensar o óleo", "Consumir menos em qualquer condição", "Não precisar de mistura"], e: "Comprime o ar rarefeito e mantém a pressão de admissão." },
