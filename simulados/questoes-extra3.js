@@ -1,0 +1,127 @@
+// Banco extra 3 — Piloto Privado. A alternativa CERTA é a primeira.
+(function () {
+  const add = (k, l) => window.QUESTOES[k].lista.push(...l);
+
+  add("regulamentos", [
+    { q: "O exame médico exigido para o Piloto Privado é o CMA de:", o: ["2ª classe", "1ª classe", "3ª classe", "4ª classe"], e: "PP: 2ª classe. PC e PLA: 1ª classe." },
+    { q: "Durante a instrução, o aluno que ainda não tem licença voa solo com base em:", o: ["Autorização do instrutor, registrada conforme as regras da escola e da ANAC", "Nenhuma autorização", "Licença de PC", "Autorização do controlador"], e: "O voo solo do aluno depende do instrutor estar de acordo e registrar." },
+    { q: "Em voo VFR, a responsabilidade de evitar outras aeronaves e obstáculos é:", o: ["Do piloto, que deve 'ver e evitar'", "Só do controlador", "Do dono do aeródromo", "Do passageiro ao lado"], e: "No VFR vale o princípio de ver e ser visto." },
+    { q: "Num aeródromo com circuito pela esquerda, as curvas no circuito são feitas para a:", o: ["Esquerda", "Direita", "Esquerda só na final", "Qualquer lado"], e: "O padrão é pela esquerda, salvo quando publicado outro sentido." },
+    { q: "A altura padrão do circuito de tráfego para aviões a hélice é, em geral, de:", o: ["1.000 ft acima do aeródromo", "500 ft", "1.500 ft", "3.000 ft"], e: "Confira sempre a carta do aeródromo; pode haver valor diferente." },
+    { q: "Antes de decolar, a aeronave deve parar no:", o: ["Ponto de espera da pista", "Meio da pista", "Pátio de estacionamento", "Fim da pista"], e: "Só entra na pista com autorização ou quando a pista estiver livre." },
+    { q: "A linha amarela contínua com tracejada, cruzando a pista de táxi, indica:", o: ["O ponto de espera da pista", "Estacionamento", "Pista fechada", "Área de helicóptero"], e: "Não cruze o lado contínuo sem autorização." },
+    { q: "Os números pintados na cabeceira da pista indicam:", o: ["O rumo magnético da pista, arredondado e dividido por 10", "O comprimento da pista", "A largura da pista", "A elevação do aeródromo"], e: "Pista 09 = cerca de 090° magnético." },
+    { q: "Uma pista com cabeceiras 09 e 27 tem rumo magnético aproximado de:", o: ["090° e 270°", "009° e 027°", "900° e 270°", "045° e 225°"], e: "Cada cabeceira é o oposto da outra (180° de diferença)." },
+    { q: "Num aeródromo com pistas paralelas, as letras L, C e R significam:", o: ["Esquerda, central e direita", "Leve, comum e restrita", "Longa, curta e reserva", "Livre, controlada e restrita"], e: "Ex.: 09L e 09R." },
+    { q: "O sinal visual de uma aeronave em voo que pisca as luzes de navegação (ou o farol) significa, para a torre, que:", o: ["Ela reconheceu o sinal, à noite", "Está em emergência", "Vai arremeter", "Vai pousar na contramão"], e: "À noite: piscar faróis ou luzes. De dia: balançar as asas." },
+    { q: "Aeronave em voo recebe luz VERDE CONTÍNUA da torre. Significa:", o: ["Autorizado pousar", "Regresse para pouso", "Dê passagem", "Aeródromo impraticável"], e: "Em voo: verde contínua = livre pouso; verde intermitente = regresse para pouso." },
+    { q: "Aeronave em voo recebe luz BRANCA INTERMITENTE. Significa:", o: ["Pouse neste aeródromo e siga para o pátio", "Livre decolagem", "Não pouse", "Continue circulando"], e: "Ela vem depois da verde contínua, para orientar o pouso e o pátio." },
+    { q: "Num acidente aeronáutico, a guarda dos destroços e a preservação dos indícios é importante para:", o: ["Permitir a investigação do SIPAER", "Liberar a pista mais rápido", "Vender as peças", "Calcular o seguro"], e: "Só se mexe nos destroços para socorrer vítimas ou por segurança." },
+    { q: "O NOTAM é emitido para avisar sobre:", o: ["Mudanças temporárias em aeródromos, auxílios e espaço aéreo", "Previsão do tempo", "Preço do combustível", "Horário de aula"], e: "Leia sempre antes do voo, no AISWEB." },
+    { q: "O piloto que observar condições meteorológicas importantes em voo pode transmitir um:", o: ["AIREP (aeronotificação)", "METAR", "TAF", "NOTAM"], e: "Informações de pilotos ajudam outras tripulações." },
+    { q: "Um voo VFR noturno exige, entre outras coisas:", o: ["Aeronave equipada para o voo noturno e piloto habilitado", "Só um farol de pouso", "Apenas um GPS portátil", "Nenhum requisito especial"], e: "Luzes de navegação, iluminação de instrumentos e qualificação do piloto." },
+    { q: "A licença de piloto deve ser portada:", o: ["Junto com o CMA válido, durante o voo", "Só em voos internacionais", "Só no cheque", "Nunca, basta o número"], e: "O piloto deve estar com seus documentos válidos." },
+    { q: "Num pouso em aeródromo não controlado, se houver outra aeronave na final, o piloto deve:", o: ["Sequenciar-se atrás dela e informar a posição", "Cortar a frente", "Pousar na pista ao lado da outra", "Esperar no solo"], e: "Bom senso e comunicação na frequência." },
+    { q: "A expressão 'livre decolagem' só deve ser cotejada e cumprida quando:", o: ["A instrução for para a sua aeronave, confirmando o prefixo", "Qualquer aeronave a receber", "O piloto achar que foi para ele", "O ATIS mandar"], e: "Sempre confirme o prefixo para não decolar com a autorização de outro." }
+  ]);
+
+  add("meteorologia", [
+    { q: "O vapor d'água na atmosfera fica concentrado principalmente:", o: ["Nas camadas mais baixas da troposfera", "Na estratosfera", "Na mesosfera", "Igualmente em todas as camadas"], e: "Por isso quase todo o tempo acontece embaixo." },
+    { q: "Ao nível do mar, na ISA, a densidade do ar é de aproximadamente:", o: ["1,225 kg/m³", "12,25 kg/m³", "0,1 kg/m³", "1.013 kg/m³"], e: "Valor de referência da ISA." },
+    { q: "A pressão de 29,92 polegadas de mercúrio equivale a:", o: ["1013,25 hPa", "1000 hPa", "760 hPa", "29,92 hPa"], e: "29,92 inHg = 1013,25 hPa = 760 mmHg." },
+    { q: "O QNE (1013,2 hPa) é ajustado no altímetro para voar em:", o: ["Níveis de voo, acima da altitude de transição", "Circuito de tráfego", "Pouso", "Táxi"], e: "Todos com o mesmo ajuste para manter a separação vertical." },
+    { q: "A temperatura em que o ar começa a condensar, formando nuvem, quando sobe, é atingida no:", o: ["Nível de condensação", "Nível de transição", "Nível do mar", "Ponto de fusão"], e: "Ali fica a base das nuvens cumuliformes." },
+    { q: "A cor escura na base de uma nuvem normalmente indica:", o: ["Nuvem espessa, com muita água", "Nuvem fina", "Nuvem de gelo", "Céu limpo atrás"], e: "Quanto mais escura, mais espessa e carregada." },
+    { q: "Os Cumulus de bom tempo (Cu humilis) indicam:", o: ["Ar levemente instável e possível turbulência leve embaixo", "Trovoada iminente", "Nevoeiro", "Chuva contínua"], e: "Embaixo deles costuma haver térmicas e ar um pouco agitado." },
+    { q: "O Cumulus congestus (TCU) é:", o: ["Um Cumulus grande, em crescimento, que pode virar Cb", "Uma nuvem alta de gelo", "Um nevoeiro", "Uma nuvem em camada"], e: "Sinal de forte instabilidade." },
+    { q: "As pancadas de chuva (SH no METAR) estão ligadas a nuvens:", o: ["Cumuliformes", "Estratiformes", "Cirriformes", "Nevoeiro"], e: "Pancada: começa e termina de repente. Chuva contínua: estratiformes." },
+    { q: "No METAR, SHRA significa:", o: ["Pancada de chuva", "Chuva contínua", "Chuvisco", "Neve"], e: "SH = shower (pancada); RA = chuva." },
+    { q: "No METAR, VCSH significa:", o: ["Pancadas nas vizinhanças do aeródromo", "Pancada forte no aeródromo", "Vento calmo", "Visibilidade reduzida"], e: "VC = vicinity (entre 8 e 16 km)." },
+    { q: "No METAR, o grupo 00000KT indica:", o: ["Vento calmo", "Vento de norte com zero nós de rajada", "Vento variável", "Sem informação"], e: "Calmaria." },
+    { q: "No METAR, VRB03KT indica:", o: ["Vento de direção variável com 3 nós", "Vento de 030° com 3 nós", "Visibilidade de 300 m", "Rajada de 3 nós"], e: "VRB = variável, comum com vento fraco." },
+    { q: "No METAR, o grupo 2000 sozinho, após o vento, indica:", o: ["Visibilidade de 2.000 m", "Nuvens a 2.000 ft", "Vento de 200°", "QNH 2000"], e: "Visibilidade em metros." },
+    { q: "No METAR, NSC significa:", o: ["Nenhuma nuvem significativa", "Nevoeiro em formação", "Neve sobre a pista", "Sem controle"], e: "Sem nuvens abaixo de 5.000 ft ou da MSA, e sem Cb/TCU." },
+    { q: "Um METAR das 1200Z é a observação feita às:", o: ["12:00 UTC", "12:00 hora de Brasília", "12:00 hora local", "Meio-dia do dia seguinte"], e: "Toda hora no METAR é UTC." },
+    { q: "Num dia quente de verão, o horário com mais chance de trovoadas no interior do Brasil costuma ser:", o: ["À tarde", "De madrugada", "Logo ao nascer do sol", "Ao meio-dia em ponto, sempre"], e: "O solo aquece durante o dia e a convecção cresce à tarde." },
+    { q: "A brisa terrestre sopra:", o: ["À noite, da terra para o mar", "De dia, do mar para a terra", "Só no inverno", "Do mar para a terra à noite"], e: "À noite a terra esfria mais rápido que o mar." },
+    { q: "O vento que sobe a encosta durante o dia, com o aquecimento, chama-se:", o: ["Vento anabático", "Vento catabático", "Foehn", "Alísio"], e: "Anabático sobe (dia); catabático desce (noite)." },
+    { q: "A turbulência de céu claro em baixos níveis, perto de serras, com vento forte, é chamada de turbulência:", o: ["Orográfica (mecânica)", "Convectiva", "De esteira", "Frontal"], e: "Vento forte sobre o relevo gera turbulência a sotavento." },
+    { q: "Para evitar o gelo no carburador, o piloto deve:", o: ["Usar o aquecimento do carburador conforme o manual, principalmente com motor reduzido", "Empobrecer muito a mistura", "Voar sempre com potência máxima", "Desligar um magneto"], e: "Antes de reduzir para a descida, ligue o aquecimento se o manual mandar." },
+    { q: "Logo depois de ligar o aquecimento do carburador com gelo formado, a RPM costuma:", o: ["Cair um pouco e depois subir, quando o gelo derrete", "Subir de imediato e depois cair", "Não mudar", "Zerar"], e: "Ar quente é menos denso e a água derretida passa pelo motor." }
+  ]);
+
+  add("navegacao", [
+    { q: "A Terra tem forma aproximada de:", o: ["Uma esfera levemente achatada nos polos", "Um cubo", "Uma esfera perfeita", "Um disco"], e: "Achatamento pequeno; nas contas de navegação é tratada como esfera." },
+    { q: "O eixo da Terra passa pelos:", o: ["Polos geográficos", "Polos magnéticos", "Trópicos", "Equador"], e: "O polo magnético fica afastado do geográfico." },
+    { q: "O Trópico de Capricórnio passa perto de qual latitude?", o: ["23,5° S", "23,5° N", "66,5° S", "0°"], e: "Passa, por exemplo, perto de São Paulo." },
+    { q: "Num ponto a leste de Greenwich, a longitude é designada pela letra:", o: ["E", "W", "N", "S"], e: "E leste, W oeste." },
+    { q: "Todo o território brasileiro fica a:", o: ["Oeste de Greenwich", "Leste de Greenwich", "Exatamente em Greenwich", "Norte e sul de Greenwich"], e: "Por isso as longitudes brasileiras são W." },
+    { q: "A maior parte do território brasileiro fica no Hemisfério:", o: ["Sul", "Norte", "Leste", "Igualmente dividido"], e: "Só uma parte pequena, no norte, fica acima do Equador." },
+    { q: "Rumo verdadeiro 045°, declinação 20° W. O rumo magnético é:", o: ["065°", "025°", "045°", "020°"], e: "W soma: 45 + 20 = 065°." },
+    { q: "Rumo verdadeiro 350°, declinação 21° W. O rumo magnético é:", o: ["011°", "329°", "371°", "350°"], e: "350 + 21 = 371 → 371 − 360 = 011°." },
+    { q: "Rumo magnético 010°, declinação 20° W. O rumo verdadeiro é:", o: ["350°", "030°", "010°", "340°"], e: "Do magnético para o verdadeiro com W: subtrai. 010 − 20 = −10 → 350°." },
+    { q: "Vento vindo exatamente de proa:", o: ["Reduz a velocidade no solo e não causa deriva", "Aumenta a velocidade no solo", "Causa deriva máxima", "Não altera nada"], e: "Vento de proa ou de cauda puro muda só a velocidade." },
+    { q: "Para voar uma rota de 090° com vento vindo do norte, o piloto deve aproar:", o: ["Um pouco à esquerda de 090°", "Um pouco à direita de 090°", "Exatamente em 090°", "Em 180°"], e: "Vento do norte empurra para o sul (direita); aproe para o norte (esquerda)." },
+    { q: "Um voo com velocidade no solo de 100 kt percorre, em 1 minuto:", o: ["Cerca de 1,7 NM", "1 NM", "10 NM", "100 NM"], e: "100 ÷ 60 ≈ 1,67 NM/min." },
+    { q: "Distância de 75 NM e velocidade no solo de 150 kt. O tempo de voo é:", o: ["30 minutos", "45 minutos", "1 hora", "20 minutos"], e: "75 ÷ 150 = 0,5 h." },
+    { q: "Consumo de 35 L/h e voo de 2h20. O combustível gasto é de aproximadamente:", o: ["82 L", "70 L", "90 L", "75 L"], e: "2,33 h × 35 ≈ 82 L." },
+    { q: "Voando a 3.000 ft com VI de 90 kt, a VA aproximada é:", o: ["95 kt", "90 kt", "120 kt", "100 kt"], e: "3 × 2% = 6%: 90 × 1,06 ≈ 95 kt." },
+    { q: "Partiu às 10:50Z com tempo estimado de 2h25. A chegada prevista é às:", o: ["13:15Z", "12:75Z", "13:25Z", "12:15Z"], e: "10:50 + 2:25 = 13:15Z." },
+    { q: "São 14:30 hora de Brasília (UTC −3). A hora UTC é:", o: ["17:30Z", "11:30Z", "14:30Z", "18:30Z"], e: "A oeste de Greenwich, para ir à UTC soma-se: 14:30 + 3 = 17:30Z." },
+    { q: "Na carta, a altitude dos pontos mais altos do terreno e obstáculos costuma ser dada em:", o: ["Pés", "Metros, sempre", "Milhas", "Graus"], e: "Confira a legenda da carta, mas nas cartas aeronáuticas brasileiras é usual em pés." },
+    { q: "As cores de relevo (tons de verde a marrom) nas cartas indicam:", o: ["A altitude do terreno", "A temperatura", "A vegetação apenas", "A pressão"], e: "Quanto mais escuro o marrom, mais alto." },
+    { q: "Antes de uma navegação visual, é importante marcar na carta:", o: ["A rota, os pontos de checagem e os tempos estimados", "Só o destino", "Só o aeródromo de partida", "Nada, basta o GPS"], e: "O planejamento é o que salva quando algo dá errado." },
+    { q: "Um aeródromo alternativo, num voo VFR, serve para:", o: ["Ter onde pousar se o destino ficar impraticável", "Abastecer sempre", "Fazer o cheque", "Trocar de avião"], e: "Planeje combustível para chegar até ele com reserva." },
+    { q: "O GPS portátil, num voo VFR, deve ser usado:", o: ["Como auxílio, sem abandonar a navegação visual e a carta", "Como única fonte, sempre", "Só no solo", "Nunca"], e: "Bateria acaba e sinal falha; mantenha a carta acompanhada." }
+  ]);
+
+  add("teoria", [
+    { q: "A Terceira Lei de Newton explica, na hélice, que:", o: ["Ela empurra o ar para trás e o ar empurra o avião para frente", "O avião flutua como um barco", "O peso diminui com a velocidade", "A sustentação vem do motor"], e: "Ação e reação." },
+    { q: "O efeito Venturi mostra que, num estreitamento, o ar:", o: ["Acelera e a pressão cai", "Desacelera e a pressão sobe", "Para", "Esquenta muito"], e: "Base do carburador e da ideia de Bernoulli." },
+    { q: "A sustentação atua:", o: ["Perpendicular ao vento relativo", "Paralela ao vento relativo", "Sempre na vertical em relação ao solo", "Na direção do peso"], e: "O arrasto é paralelo ao vento relativo." },
+    { q: "Numa subida estabilizada, para manter a velocidade, a tração deve ser:", o: ["Maior que o arrasto", "Igual a zero", "Menor que o arrasto", "Igual ao peso"], e: "Parte do peso age para trás na trajetória." },
+    { q: "Com o avião planando (motor reduzido), a força que o mantém em movimento é:", o: ["Uma componente do peso ao longo da trajetória", "A tração da hélice", "A sustentação", "O vento"], e: "Por isso o nariz fica mais baixo no planeio." },
+    { q: "A envergadura da asa é:", o: ["A distância de uma ponta à outra", "A distância do bordo de ataque ao de fuga", "A espessura da asa", "A área da asa"], e: "Corda é a 'largura' do perfil." },
+    { q: "O bordo de ataque é:", o: ["A parte da frente do perfil, que encontra o ar primeiro", "A parte de trás", "A ponta da asa", "A raiz da asa"], e: "Bordo de fuga é a parte de trás." },
+    { q: "A pressão no intradorso (parte de baixo) da asa, em voo normal, é:", o: ["Maior que a do extradorso", "Menor que a do extradorso", "Igual", "Zero"], e: "A diferença de pressão gera a sustentação." },
+    { q: "O ângulo crítico (de estol) de um perfil comum fica, tipicamente, entre:", o: ["15° e 20°", "2° e 5°", "40° e 50°", "80° e 90°"], e: "Varia com o perfil, mas é dessa ordem." },
+    { q: "Asa suja de gelo, geada ou barro pode causar:", o: ["Estol em ângulo menor e velocidade maior que a normal", "Mais sustentação", "Menos arrasto", "Nenhum efeito"], e: "Até uma geada fina estraga a sustentação. Nunca decole com a asa contaminada." },
+    { q: "No pouso com vento cruzado, uma técnica usada é:", o: ["Asa baixa para o lado do vento e pedal contrário para alinhar", "Asas niveladas e sem pedal", "Asa baixa do lado oposto ao vento", "Pousar sempre de lado"], e: "Glissada controlada mantém o avião alinhado com a pista." },
+    { q: "No táxi com vento forte de proa, num avião de trem convencional, o manche deve ficar:", o: ["Para trás (cabrado)", "Para frente", "No neutro", "Para o lado oposto"], e: "Com vento de cauda, manche à frente." },
+    { q: "No táxi com vento de cauda pela esquerda, os comandos devem ficar:", o: ["Manche à frente e aileron para a direita (afastando do vento)", "Manche para trás e aileron para a esquerda", "Tudo neutro", "Manche à frente e aileron para a esquerda"], e: "Regra: 'mergulhe para longe do vento' quando ele vem de trás." },
+    { q: "O 'cavalo de pau' é uma tendência típica de aviões com trem:", o: ["Convencional (bequilha)", "Triciclo", "Retrátil triciclo", "De esqui"], e: "O CG atrás das rodas principais tende a girar o avião." },
+    { q: "O uso dos flapes na decolagem (conforme o manual) serve para:", o: ["Decolar com velocidade menor e corrida mais curta", "Aumentar a velocidade máxima", "Reduzir o peso", "Melhorar o cruzeiro"], e: "Use a configuração indicada no manual." },
+    { q: "Recolher os flapes de uma só vez, logo após decolar e perto do chão, pode:", o: ["Fazer o avião afundar pela perda de sustentação", "Fazer o avião subir mais", "Aumentar a sustentação", "Não ter efeito"], e: "Recolha aos poucos e com velocidade segura." },
+    { q: "Numa curva de grande inclinação sem aumentar a potência, o avião tende a:", o: ["Perder altura e velocidade", "Ganhar altura", "Acelerar", "Ficar igual"], e: "Mais ângulo de ataque aumenta o arrasto induzido." },
+    { q: "A tendência de o avião levantar o nariz ao aumentar a potência é contida:", o: ["Com o profundor e o compensador", "Com os flapes", "Com o leme apenas", "Com o freio"], e: "Compense o avião para cada potência e velocidade." },
+    { q: "Num avião bem compensado em voo nivelado, ao reduzir a potência sem mexer no manche, o nariz tende a:", o: ["Baixar, e o avião desce mantendo a velocidade aproximada", "Subir", "Ficar parado", "Ir para a direita"], e: "O avião tende a manter a velocidade para a qual foi compensado." },
+    { q: "O fator de carga é definido como:", o: ["A sustentação dividida pelo peso", "O peso dividido pela área", "A velocidade dividida pelo peso", "A potência dividida pelo peso"], e: "n = L ÷ W. No voo nivelado, n = 1." },
+    { q: "Numa rajada vertical forte, o fator de carga:", o: ["Aumenta de repente", "Fica sempre 1", "Diminui sempre", "Não tem relação"], e: "Por isso se reduz para a velocidade de manobra em ar turbulento." },
+    { q: "O 'arco verde' do velocímetro vai:", o: ["Da Vs1 à Vno, faixa normal de operação", "Da Vs0 à Vfe", "Da Vno à Vne", "Do zero à Vs0"], e: "Faixa para qualquer condição de voo." }
+  ]);
+
+  add("tecnicos", [
+    { q: "A fuselagem do tipo treliça é formada por:", o: ["Tubos soldados, com revestimento de tela ou chapa", "Só chapas sem estrutura", "Madeira maciça", "Plástico inflável"], e: "Comum em aviões antigos e em muitos agrícolas." },
+    { q: "O revestimento de tela em aviões antigos é esticado e protegido por:", o: ["Dope (verniz) aplicado sobre a tela", "Cola branca", "Óleo de motor", "Graxa"], e: "O dope tensiona e protege a tela." },
+    { q: "A corrosão em peças de alumínio aparece normalmente como:", o: ["Pó branco ou acinzentado", "Ferrugem vermelha", "Bolhas verdes sempre", "Manchas pretas de óleo"], e: "No aço, a ferrugem é avermelhada." },
+    { q: "O compensador de profundor é comandado, na cabine, por:", o: ["Uma roda ou manivela de compensação", "Os pedais", "A manete de potência", "O botão do rádio"], e: "Alguns aviões têm compensador elétrico no manche." },
+    { q: "Os cabos de comando que ligam o manche às superfícies são tensionados por:", o: ["Esticadores", "Molas do motor", "Freios", "Magnetos"], e: "A tensão correta é ajustada na manutenção." },
+    { q: "Os batentes dos comandos servem para:", o: ["Limitar o curso máximo das superfícies", "Aumentar a velocidade", "Prender o avião no solo", "Medir o combustível"], e: "Protegem a estrutura de excesso de deflexão." },
+    { q: "A trava de comandos (gust lock) deve ser:", o: ["Retirada antes do voo, verificada no pré-voo", "Mantida durante o voo", "Usada só na decolagem", "Ligada ao magneto"], e: "Decolar com a trava é causa conhecida de acidentes." },
+    { q: "O pré-voo externo deve incluir:", o: ["Combustível, óleo, superfícies, pneus, hélice e drenos", "Só o nível de combustível", "Só a pintura", "Só o rádio"], e: "Siga o checklist do manual." },
+    { q: "Rachaduras ou mossas na hélice encontradas no pré-voo:", o: ["Impedem o voo até a avaliação da manutenção", "Podem ser ignoradas se pequenas", "Melhoram o desempenho", "São normais"], e: "Uma pá que quebra em voo causa vibração destrutiva." },
+    { q: "A RPM máxima do motor está marcada no tacômetro por:", o: ["Uma linha vermelha", "Um arco verde", "Um arco amarelo", "Uma linha azul"], e: "Arco verde é a faixa normal." },
+    { q: "Um motor a pistão com 4 cilindros opostos tem os cilindros dispostos:", o: ["Dois de cada lado, horizontalmente", "Em linha vertical", "Em estrela", "Em V a 90°"], e: "É a configuração mais comum na aviação geral (ex.: Lycoming O-320)." },
+    { q: "O 'O' na designação de motores como O-320 indica:", o: ["Cilindros opostos", "Óleo especial", "Origem americana", "Octanagem"], e: "320 é a cilindrada em polegadas cúbicas." },
+    { q: "A designação IO-540 indica um motor:", o: ["De injeção, cilindros opostos, 540 pol³", "Com turbo, em linha", "Radial de 540 hp", "Elétrico"], e: "I = injeção, O = opostos. Um T indicaria turbo." },
+    { q: "O motor de passo fixo tem como desvantagem:", o: ["A hélice só é eficiente numa faixa de velocidade", "Ser mais pesado", "Ser mais caro", "Precisar de governador"], e: "A de passo variável se adapta a decolagem e cruzeiro." },
+    { q: "Numa hélice de velocidade constante, a manete azul controla:", o: ["A RPM (passo da hélice)", "A mistura", "A potência", "O aquecimento do carburador"], e: "Preta: potência. Azul: hélice. Vermelha: mistura." },
+    { q: "A manete vermelha, nos aviões a pistão, controla:", o: ["A mistura", "A potência", "A hélice", "O trem de pouso"], e: "Cores padrão: preta, azul e vermelha." },
+    { q: "Ao aumentar a potência num avião com hélice de velocidade constante, a ordem correta é:", o: ["Mistura, hélice e depois potência", "Potência, hélice e mistura", "Hélice, potência e mistura", "Qualquer ordem"], e: "Para reduzir é o contrário: potência, hélice, mistura. Siga o manual." },
+    { q: "O manômetro de admissão (manifold pressure) indica:", o: ["A pressão no coletor de admissão, ligada à potência", "A pressão do óleo", "A pressão do pneu", "A altitude"], e: "Usado junto com a RPM em aviões de passo variável." },
+    { q: "Com o motor parado no solo, o manômetro de admissão indica aproximadamente:", o: ["A pressão atmosférica local", "Zero", "A pressão do óleo", "29,92 sempre"], e: "Ao nível do mar, perto de 30 inHg." },
+    { q: "A bateria do avião é usada principalmente para:", o: ["Dar a partida e alimentar o sistema elétrico com o motor parado ou em pane do alternador", "Gerar a faísca das velas", "Mover a hélice", "Aquecer o carburador"], e: "Com o motor funcionando, o alternador assume." },
+    { q: "A luz de baixa tensão (LOW VOLTS) acesa em voo indica provável:", o: ["Falha do alternador", "Excesso de combustível", "Gelo no pitot", "Trem baixado"], e: "Reduza a carga elétrica e siga o checklist." },
+    { q: "O sistema de vácuo, nos aviões leves, aciona normalmente:", o: ["O horizonte artificial e o giro direcional", "O velocímetro e o altímetro", "O tacômetro", "A bússola"], e: "O pau e bola costuma ser elétrico, para ter redundância." }
+  ]);
+})();
