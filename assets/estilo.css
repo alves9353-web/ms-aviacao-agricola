@@ -49,4 +49,4 @@ code,.cod{font-family:ui-monospace,Consolas,monospace;background:var(--claro);pa
 .navmat a.prox{text-align:right}
 footer{text-align:center;padding:24px;color:var(--cinza);font-size:.9rem}
 @media (max-width:600px){.card{padding:22px 18px}}
-@media print{.topo,.navmat,footer{display:none}.capa{padding:20px;color:#000;background:none}.capa h1,.capa p{text-shadow:none}main{margin-top:0}.card{box-shadow:none;border:1px solid #ccc}}
+@media print{.topo,.navmat,footer,.baixar{display:none}.capa{padding:20px;color:#000;background:none}.capa h1,.capa p{text-shadow:none}main{margin-top:0}.card{box-shadow:none;border:1px solid #ccc}}
